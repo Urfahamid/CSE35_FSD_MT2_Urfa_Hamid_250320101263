@@ -1,0 +1,25 @@
+{
+  "name": "cse35_fsd_mt2_urfa_hamid_250320101263",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Urfahamid/CSE35_FSD_MT2_Urfa_Hamid_250320101263.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Urfahamid/CSE35_FSD_MT2_Urfa_Hamid_250320101263/issues"
+  },
+  "homepage": "https://github.com/Urfahamid/CSE35_FSD_MT2_Urfa_Hamid_250320101263#readme",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.3.0"
+  }
+}
